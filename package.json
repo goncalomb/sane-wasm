@@ -1,6 +1,6 @@
 {
   "name": "sane-wasm",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "A project to bring the SANE API to the web.",
   "type": "module",
   "main": "dist/index.js",
